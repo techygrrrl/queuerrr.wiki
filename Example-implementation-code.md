@@ -150,6 +150,33 @@ data class QueuerrrResponseInfo(
 // endregion Requests and Responses
 ```
 
+HTTP client helper:
+
+```kt
+suspend inline fun <reified T> HttpClient.makeGet(
+    url: String,
+    headersMap: Map<String, String>? = null,
+): Result<T> =
+    try {
+        val response: HttpResponse = get(url) {
+            contentType(ContentType.Application.Json)
+            headers {
+                headersMap?.forEach { (k, v) -> append(k, v) }
+            }
+        }
+
+        if (response.status.isSuccess()) {
+            val responseBody: T = response.body()
+            Result.success(responseBody)
+        } else {
+            val responseText = response.bodyAsText()
+            Result.failure(Throwable(responseText))
+        }
+    } catch (e: Exception) {
+        Result.failure(e)
+    }
+```
+
 Example initialization of the API client:
 
 ```kt
