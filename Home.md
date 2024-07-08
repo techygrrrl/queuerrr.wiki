@@ -41,6 +41,11 @@ You'll need to sign up for Vercel, link your Github account and your fork or cop
 - `AUTH_TOKEN`: A generated string which acts as an API token so you can modify your queue via the API.
 
 
+### Run the migrations in your Postgres SQL editor
+
+The migrations are in `./scripts/sql`. Run them in order manually.
+
+
 ### Trigger a build
 
 In the Vercel dashboard, trigger a build once you've added your environment variables. Your queue should now be ready to use. 
