@@ -4,7 +4,7 @@
 
 This documentation will go through how you can set this up for yourself.
 
-While this built for my Twitch streams, it is streaming platform-agnostic, and you can use it on any streaming platform that allows you to write chatbots.
+While I built this for my Twitch streams, it is streaming platform-agnostic, and you can use it on any streaming platform that allows you to write chatbots, or has something like channel point redemptions.
 
 
 ## Fork the repository or click "Use template"
