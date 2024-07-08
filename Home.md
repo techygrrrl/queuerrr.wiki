@@ -47,3 +47,5 @@ In the Vercel dashboard, trigger a build once you've added your environment vari
 ## 🚀 You're ready to go!
 
 Once your deployment is successful, you should be ready to go. Read the API documentation.
+
+![Screenshot 2024-07-07 at 10 52 56 PM](https://github.com/techygrrrl/queuerrr/assets/88961088/11ab43bb-c3d6-48c9-82b4-79ad75e5e191)
