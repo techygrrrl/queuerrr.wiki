@@ -1,6 +1,6 @@
 ![queuerrr-banner](https://github.com/techygrrrl/queuerrr/assets/88961088/112baa15-7a30-4095-94a8-2a07e679e6b2)
 
-**queuerrr** is a simple, API-first queueing system for streamers. It's geared towards streamers who can do software development since it's API-first, but anyone can use it.
+**queuerrr** is a simple, API-first queueing system for streamers. It's geared towards streamers who can do software development since it's API-first, but anyone can use it. It's meant to be deployed to Vercel but you can run it on a VPS too.
 
 This documentation will go through how you can set this up for yourself.
 
