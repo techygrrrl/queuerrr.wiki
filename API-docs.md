@@ -87,7 +87,7 @@ Recommended Twitch chat command mapping: `!queue info` which could output either
 ```
 
 
-### GET /api/join
+## GET /api/join
 
 Allows a user to join the queue.
 
@@ -122,7 +122,7 @@ curl --request GET \
 ```
 
 
-### GET /api/leave
+## GET /api/leave
 
 Allows a user to leave the queue.
 
@@ -148,7 +148,7 @@ curl --request GET \
 }
 ```
 
-### GET /api/next
+## GET /api/next
 
 Recommended for use only by broadcasters and moderators since this mutates the current queue, popping the first person in line off.
 
@@ -175,7 +175,7 @@ curl --request GET \
 ```
 
 
-### GET /api/position
+## GET /api/position
 
 Get the current position of a user.
 
