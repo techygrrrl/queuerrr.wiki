@@ -36,7 +36,7 @@ Recommended Twitch chat command mapping: `!queue clear`
 
 ```sh
 curl --request GET \
-  --url http://localhost:3000/api/clear \
+  --url https://queuerrr.vercel.app/api/clear \
   --header 'Authorization: Bearer someGeneratedTokenABC123'
 ```
 
