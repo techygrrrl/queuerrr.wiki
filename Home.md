@@ -16,6 +16,8 @@ Forks will allow you to pull in upstream changes, while "use template" will give
 
 You can make code changes to update the branding to be more suitable for your stream. See [CONTRIBUTING.md](https://github.com/techygrrrl/queuerrr/blob/main/CONTRIBUTING.md) for how to run the project.
 
+You may also want to update the commands section in case your commands are different than mine.
+
 
 ### Tech stack
 
